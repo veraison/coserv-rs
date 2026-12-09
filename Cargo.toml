@@ -41,7 +41,7 @@ mime = "0.3.17"
 thiserror = "2.0.17"
 corim-rs = "0.3.1"
 time = { version = "0.3.55", features = [ "serde" ] }
-cmw = "0.1.0"
+cmw = { git = "https://github.com/veraison/rust-cmw", rev = "a3830a5" }
 base64 = "0.22.1"
 
 [features]
